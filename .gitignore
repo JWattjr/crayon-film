@@ -1,0 +1,12 @@
+*.zip
+__pycache__/
+.venv/
+harbour/
+rolling/
+illustrated.mp4
+banner2.jpg
+examples/night-shift/*
+!examples/night-shift/scene.js
+!examples/night-shift/score.py
+examples/rolling-check/*
+!examples/rolling-check/scene.js

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crayon Film"
+  short_description: "Animate original stories in layered crayon and ink"
+  default_prompt: "Use $crayon-film to animate an original short with pencil outlines, layered crayon colour and synchronized sound."

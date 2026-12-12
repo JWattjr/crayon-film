@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Crayon Film</title><link rel="icon" href="data:,">
+<style>body{margin:0;display:grid;place-items:center;min-height:100vh;background:#25202b}canvas{max-width:100vw;max-height:100vh}</style>
+<canvas id="print"></canvas><script type="module">
+try {
+ const ink=await import('./src/ink.js');
+ const film=await import('./scene.js');
+ await document.fonts.ready;
+ if(!ink.scene.children.length&&!film.finish)throw Error('No subject yet. Build your film in scene.js first.');
+ window.draw=t=>{
+   film.pose(t);
+   ink.print(t);
+   if(film.finish){ink.ctx.save();film.finish(t,ink.ctx);ink.ctx.restore()}
+ };
+ window.draw(Number(ink.params.get('t')||0));
+ window.ready=ink.renderer;
+} catch (e) {window.problem=String(e.stack||e);document.body.textContent=window.problem}
+</script></html>
