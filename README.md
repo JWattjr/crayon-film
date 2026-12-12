@@ -10,10 +10,10 @@
 
 <p align="center">Give your coding agent a story. Crayon Film helps it draw the cast, animate the action and score the moment everything changes. The pencil lines follow the actors. The grain of the paper stays still.</p>
 
-<p align="center"><a href="https://github.com/JWattjr/crayon-film/releases/latest/download/Night-Shift.mp4"><img src=".github/media/harbour.webp" width="90%" alt="A red tugboat whistles twice. A sleepy lighthouse opens its eyes and sweeps a golden beam across the harbour."></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/JWattjr/crayon-film/v1.0.0/media/Night-Shift.mp4"><img src=".github/media/harbour.webp" width="90%" alt="A red tugboat whistles twice. A sleepy lighthouse opens its eyes and sweeps a golden beam across the harbour."></a></p>
 
 <p align="center"><strong>Night Shift</strong> · Nine seconds · 540 frames · Original stereo score<br>
-<a href="https://github.com/JWattjr/crayon-film/releases/latest/download/Night-Shift.mp4"><strong>Download the film with sound</strong></a> · <a href="examples/night-shift/scene.js">Explore the scene</a> · <a href="examples/night-shift/score.py">Read the score</a></p>
+<a href="https://raw.githubusercontent.com/JWattjr/crayon-film/v1.0.0/media/Night-Shift.mp4"><strong>Download the film with sound</strong></a> · <a href="examples/night-shift/scene.js">Explore the scene</a> · <a href="examples/night-shift/score.py">Read the score</a></p>
 
 The tug whistles twice. The lighthouse blinks. When the beam reaches the tug, a tiny lamp on its roof answers. One clock drives the boat, the eyes, the light and the music. Change the timing in the source and you can direct the exchange yourself.
 
